@@ -1,0 +1,82 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/balar_ku1rb7l/OneDrive/Documents/Quality_throught/Parallel_sub_4bit
+T_opt
+!s110 1780677921
+V0:Qgh0VBNMYeeAzjN@Ib_0
+04 2 4 work tb fast 0
+=1-38d57a30ae5d-6a22fd21-24d-ca4
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.6d;65
+vfull_adder
+Z2 !s110 1780677919
+!i10b 1
+!s100 Q3F69ERG;7BUNYPFgHjz<1
+IeSHcc189GN0fEQ2C_Y_am2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1779439667
+8full_adder.v
+Ffull_adder.v
+L0 1
+Z4 OL;L;10.6d;65
+r1
+!s85 0
+31
+Z5 !s108 1780677919.000000
+Z6 !s107 full_adder.v|parallel_sub.v|parallel_sub_tb.v|
+Z7 !s90 -reportprogress|300|parallel_sub_tb.v|
+!i113 0
+Z8 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vparallel_sub
+R2
+!i10b 1
+!s100 8NabZ8l;ez;Qa@VSkD=C91
+I^3<Q[L@mIWWm?>A@8CWF11
+R3
+R0
+w1780677796
+8parallel_sub.v
+Fparallel_sub.v
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
+vtb
+R2
+!i10b 1
+!s100 MnM[d5d9SACel?2hLEf`R3
+If50mz4jz23aIi4:];L8`03
+R3
+R0
+w1780677911
+8parallel_sub_tb.v
+Fparallel_sub_tb.v
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R1
